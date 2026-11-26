@@ -1,7 +1,7 @@
 function pedirNotas() {
     let notas = prompt("Ingrese las notas separadas por comas:").split(",");
     let notasvalidas = [];
-    for (let i = 0; i < notas.length; i++) {
+    for (let i = 0; i < notas.length; i++) {0.
         if(isNaN(notas[i]) || notas[i] < 0 || notas[i] > 10) {
             console.log("Nota inválida:", notas[i]);
 
