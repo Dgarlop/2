@@ -15,7 +15,7 @@ class Ventana(QMainWindow):
         self.boton = QPushButton("Ejercicio1")
 
         # Colocamos el botón en el centro de la ventana
-        #self.setCentralWidget(self.boton)
+        self.setCentralWidget(self.boton)
 
 
 if __name__ == "__main__":

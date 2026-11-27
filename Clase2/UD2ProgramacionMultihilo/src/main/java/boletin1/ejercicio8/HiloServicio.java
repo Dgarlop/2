@@ -13,6 +13,4 @@ public class HiloServicio{
 		//Scanner sc = new Scanner(null);
 		
 	}
-	
-
 }
