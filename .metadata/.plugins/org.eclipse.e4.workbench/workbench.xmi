@@ -393,27 +393,9 @@
       <tags>categoryTag:Help</tags>
     </sharedElements>
     <sharedElements xsi:type="advanced:Area" xmi:id="_34dwtbfjEfGar-T643HoMQ" elementId="org.eclipse.ui.editorss" selectedElement="_34dwtrfjEfGar-T643HoMQ">
-      <children xsi:type="basic:PartStack" xmi:id="_34dwtrfjEfGar-T643HoMQ" elementId="org.eclipse.e4.primaryDataStack" selectedElement="_f5K8MNEUEfG7a4l4CTXIjw">
+      <children xsi:type="basic:PartStack" xmi:id="_34dwtrfjEfGar-T643HoMQ" elementId="org.eclipse.e4.primaryDataStack">
         <tags>EditorStack</tags>
         <tags>org.eclipse.e4.primaryDataStack</tags>
-        <children xsi:type="basic:Part" xmi:id="_zq-ucMxhEfGMI5BOjyvNrg" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="ContadorPalabras.java" iconURI="platform:/plugin/org.eclipse.jdt.ui/icons/full/obj16/jcu_obj.svg" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.ui.CompilationUnitEditor&quot; name=&quot;ContadorPalabras.java&quot; partName=&quot;ContadorPalabras.java&quot; title=&quot;ContadorPalabras.java&quot; tooltip=&quot;repasojava/src/main/java/Archivos/Boletin2/CunetaPalabras/ContadorPalabras.java&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/repasojava/src/main/java/Archivos/Boletin2/CunetaPalabras/ContadorPalabras.java&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;0&quot; selectionTopPixel=&quot;0&quot;/>&#xD;&#xA;&lt;/editor>"/>
-          <tags>Editor</tags>
-          <tags>removeOnHide</tags>
-          <tags>org.eclipse.jdt.ui.CompilationUnitEditor</tags>
-        </children>
-        <children xsi:type="basic:Part" xmi:id="_EV5-MMxjEfGMI5BOjyvNrg" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="LanzadorContadoresPalabras.java" iconURI="platform:/plugin/org.eclipse.jdt.ui/icons/full/obj16/jcu_obj.svg" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.ui.CompilationUnitEditor&quot; name=&quot;LanzadorContadoresPalabras.java&quot; partName=&quot;LanzadorContadoresPalabras.java&quot; title=&quot;LanzadorContadoresPalabras.java&quot; tooltip=&quot;repasojava/src/main/java/Archivos/Boletin2/CunetaPalabras/LanzadorContadoresPalabras.java&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/repasojava/src/main/java/Archivos/Boletin2/CunetaPalabras/LanzadorContadoresPalabras.java&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;88&quot; selectionTopPixel=&quot;0&quot;/>&#xD;&#xA;&lt;/editor>"/>
-          <tags>Editor</tags>
-          <tags>removeOnHide</tags>
-          <tags>org.eclipse.jdt.ui.CompilationUnitEditor</tags>
-        </children>
-        <children xsi:type="basic:Part" xmi:id="_f5K8MNEUEfG7a4l4CTXIjw" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="Controlador.java" iconURI="platform:/plugin/org.eclipse.jdt.ui/icons/full/obj16/jcu_obj.svg" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.ui.CompilationUnitEditor&quot; name=&quot;Controlador.java&quot; partName=&quot;Controlador.java&quot; title=&quot;Controlador.java&quot; tooltip=&quot;Clase2/src/main/java/Acceso_Datos/Controller/Controlador.java&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/Clase2/src/main/java/Acceso_Datos/Controller/Controlador.java&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;347&quot; selectionTopPixel=&quot;0&quot;/>&#xD;&#xA;&lt;/editor>"/>
-          <tags>Editor</tags>
-          <tags>removeOnHide</tags>
-          <tags>org.eclipse.jdt.ui.CompilationUnitEditor</tags>
-        </children>
       </children>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_34dwwrfjEfGar-T643HoMQ" elementId="org.eclipse.jdt.ui.PackageExplorer" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Package Explorer" iconURI="platform:/plugin/org.eclipse.jdt.ui/icons/full/eview16/package.svg" tooltip="" closeable="true">
@@ -723,12 +705,12 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_34eVwbfjEfGar-T643HoMQ" elementId="org.eclipse.ui.workbench.file">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_ZBXW4NEUEfG7a4l4CTXIjw" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.svg" tooltip="Print" command="_34fmDrfjEfGar-T643HoMQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_H4jGkO11EfG_boJ3k_RirA" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.svg" tooltip="Print" command="_34fmDrfjEfGar-T643HoMQ"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_34eV0LfjEfGar-T643HoMQ" elementId="org.eclipse.ui.workbench.edit">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_ZBX98dEUEfG7a4l4CTXIjw" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.svg" tooltip="Undo" enabled="false" command="_34fkL7fjEfGar-T643HoMQ"/>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_ZBYlANEUEfG7a4l4CTXIjw" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.svg" tooltip="Redo" enabled="false" command="_34fktbfjEfGar-T643HoMQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_H4jtou11EfG_boJ3k_RirA" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.svg" tooltip="Undo" enabled="false" command="_34fkL7fjEfGar-T643HoMQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_H4kUsO11EfG_boJ3k_RirA" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.svg" tooltip="Redo" enabled="false" command="_34fktbfjEfGar-T643HoMQ"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_34eV1LfjEfGar-T643HoMQ" elementId="additions" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -743,7 +725,7 @@
       <children xsi:type="menu:ToolBar" xmi:id="_34eV-LfjEfGar-T643HoMQ" elementId="org.eclipse.search.searchActionSet">
         <tags>Draggable</tags>
       </children>
-      <children xsi:type="menu:ToolBar" xmi:id="_34eV_bfjEfGar-T643HoMQ" elementId="org.eclipse.ui.edit.text.actionSet.presentation">
+      <children xsi:type="menu:ToolBar" xmi:id="_34eV_bfjEfGar-T643HoMQ" elementId="org.eclipse.ui.edit.text.actionSet.presentation" visible="false">
         <tags>Draggable</tags>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_34eWB7fjEfGar-T643HoMQ" elementId="group.nav" toBeRendered="false">
@@ -752,7 +734,10 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_34eWCbfjEfGar-T643HoMQ" elementId="org.eclipse.ui.workbench.navigate">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_ZBZMENEUEfG7a4l4CTXIjw" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.svg" tooltip="Pin Editor" enabled="false" type="Check" command="_34flwbfjEfGar-T643HoMQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_H4k7wO11EfG_boJ3k_RirA" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.svg" tooltip="Pin Editor" enabled="false" type="Check" command="_34flwbfjEfGar-T643HoMQ"/>
+      </children>
+      <children xsi:type="menu:ToolBar" xmi:id="_IH_QwO11EfG_boJ3k_RirA" elementId="org.eclipse.jdt.ui.CompilationUnitEditor" visible="false">
+        <tags>Draggable</tags>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_34eWFrfjEfGar-T643HoMQ" elementId="group.editor" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -3028,6 +3013,9 @@
   <commands xmi:id="_34fnKLfjEfGar-T643HoMQ" elementId="AUTOGEN:::org.eclipse.mylyn.tasks.ui.actions.view/org.eclipse.mylyn.doc.legend.show.action" commandName="Show UI Legend" description="Show Tasks UI Legend" category="_34fnYLfjEfGar-T643HoMQ"/>
   <commands xmi:id="_34fnKbfjEfGar-T643HoMQ" elementId="AUTOGEN:::org.eclipse.mylyn.tasks.ui.actions.view/org.eclipse.mylyn.context.ui.actions.tasklist.focus" commandName="Focus on Workweek" description="Focus on Workweek" category="_34fnYLfjEfGar-T643HoMQ"/>
   <commands xmi:id="_34fnKrfjEfGar-T643HoMQ" elementId="AUTOGEN:::org.eclipse.pde.ui.logViewActions/org.eclipse.jdt.debug.ui.LogViewActions.showStackTrace" commandName="Show Stack Trace in Console View" description="Show Stack Trace in Console View" category="_34fnYLfjEfGar-T643HoMQ"/>
+  <commands xmi:id="_Hk38oO11EfG_boJ3k_RirA" elementId="com.codetogether.hq.eclipse.commands.reinstall.daemon" commandName="CodeTogether: Daemon Re-Install" category="_Hk3Vke11EfG_boJ3k_RirA"/>
+  <commands xmi:id="_Hk38oe11EfG_boJ3k_RirA" elementId="com.codetogether.hq.eclipse.commands.restart.daemon.debug" commandName="CodeTogether: Daemon Restart (Debug)" category="_Hk3Vke11EfG_boJ3k_RirA"/>
+  <commands xmi:id="_Hk38ou11EfG_boJ3k_RirA" elementId="com.codetogether.hq.eclipse.commands.restart.daemon" commandName="CodeTogether: Daemon Restart" category="_Hk3Vke11EfG_boJ3k_RirA"/>
   <addons xmi:id="_34fnK7fjEfGar-T643HoMQ" elementId="org.eclipse.e4.core.commands.service" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.core.commands/org.eclipse.e4.core.commands.CommandServiceAddon"/>
   <addons xmi:id="_34fnLLfjEfGar-T643HoMQ" elementId="org.eclipse.e4.ui.contexts.service" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.services/org.eclipse.e4.ui.services.ContextServiceAddon"/>
   <addons xmi:id="_34fnLbfjEfGar-T643HoMQ" elementId="org.eclipse.e4.ui.bindings.service" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.bindings/org.eclipse.e4.ui.bindings.BindingServiceAddon"/>
@@ -3039,7 +3027,7 @@
   <addons xmi:id="_34fnM7fjEfGar-T643HoMQ" elementId="MinMax Addon" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.minmax.MinMaxAddon"/>
   <addons xmi:id="_34fnNLfjEfGar-T643HoMQ" elementId="org.eclipse.ui.workbench.addon.0" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
   <addons xmi:id="_34fnNbfjEfGar-T643HoMQ" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
-  <addons xmi:id="_YxlOcdEUEfG7a4l4CTXIjw" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
+  <addons xmi:id="_IYS0IKimEeS11vbz3f9ezw" elementId="org.eclipse.ui.ide.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_34fnN7fjEfGar-T643HoMQ" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.ide.application/org.eclipse.ui.internal.ide.application.addons.ModelCleanupAddon"/>
   <categories xmi:id="_34fnOLfjEfGar-T643HoMQ" elementId="org.eclipse.team.ui.category.team" name="Version control (Team)" description="Actions that apply when working with a version control system"/>
   <categories xmi:id="_34fnObfjEfGar-T643HoMQ" elementId="org.eclipse.ui.category.views" name="Views" description="Commands for opening views"/>
@@ -3082,4 +3070,5 @@
   <categories xmi:id="_34fnXrfjEfGar-T643HoMQ" elementId="org.eclipse.pde.ui.category.source" name="Manifest Editor Source" description="PDE Source Page actions"/>
   <categories xmi:id="_34fnX7fjEfGar-T643HoMQ" elementId="org.eclipse.terminal.view.ui.commands.category" name="Terminal Commands"/>
   <categories xmi:id="_34fnYLfjEfGar-T643HoMQ" elementId="org.eclipse.core.commands.categories.autogenerated" name="Uncategorized" description="Commands that were either auto-generated or have no category"/>
+  <categories xmi:id="_Hk3Vke11EfG_boJ3k_RirA" elementId="com.codetogether.hq.eclipse.commands.category" name="CodeTogether Commands"/>
 </application:Application>
