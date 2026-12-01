@@ -1,0 +1,10 @@
+<%- include('partials/cabecera') %>
+    <h1><%= titulo %></h1>
+    <p class="lead">Bienvenido al panel de GameZone, la tienda de videojuegos del instituto. Consulta el catálogo de juegos y de plataformas desde el menú.</p>
+
+    <ul class="list-group mt-4">
+      <li class="list-group-item">Juegos en el catálogo: <strong><%= totalJuegos %></strong></li>
+      <li class="list-group-item">Plataformas: <strong><%= totalPlataformas %></strong></li>
+      <li class="list-group-item">Juegos de Switch: <strong><%= juegosSwitch %></strong></li>
+    </ul>
+<%- include('partials/pie') %>

@@ -1,0 +1,17 @@
+{
+  "name": "tienda-juegos",
+  "version": "1.0.0",
+  "description": "GameZone, la tienda de videojuegos del instituto (Express + EJS + express.Router)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}

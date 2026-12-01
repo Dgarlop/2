@@ -1,5 +1,15 @@
-.metadata/ 
-target/ 
-.idea/ 
-*.zip 
-*.class 
+# Eclipse / IntelliJ
+.metadata/
+.idea/
+
+# Compilados
+target/
+*.class
+
+# Comprimidos y vídeos
+*.zip
+Clase2/Simulacion2/src/test/resources/*.mp4
+
+# Node.js
+node_modules/
+.env
