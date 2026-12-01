@@ -3855,3 +3855,27 @@ This warning can be switched off on the Team > Git > Confirmations and Warnings 
 
 !ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-01 11:54:42.722
 !MESSAGE Plugin is modifying testCompileSourceRoots through add(), which will not work in Maven 4.0.0. Use MavenProject.addTestCompileSourceRoot()/removeTestCompileSourceRoot() methods instead. If using a plugin, please upgrade to the latest version or report the issue to the plugin maintainer. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY com.codetogether.hq.eclipse 1 0 2026-12-01 11:58:15.718
+!MESSAGE Phone home failed due to the following issue: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+
+!ENTRY com.codetogether.hq.eclipse 1 0 2026-12-01 12:03:15.844
+!MESSAGE Phone home failed due to the following issue: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+
+!ENTRY com.codetogether.hq.eclipse 1 0 2026-12-01 12:08:15.968
+!MESSAGE Phone home failed due to the following issue: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+
+!ENTRY com.codetogether.hq.eclipse 1 0 2026-12-01 12:13:16.081
+!MESSAGE Phone home failed due to the following issue: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+
+!ENTRY com.codetogether.hq.eclipse 1 0 2026-12-01 12:18:16.195
+!MESSAGE Phone home failed due to the following issue: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+
+!ENTRY com.codetogether.hq.eclipse 1 0 2026-12-01 12:23:16.298
+!MESSAGE Phone home failed due to the following issue: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+
+!ENTRY com.codetogether.hq.eclipse 1 0 2026-12-01 12:28:16.410
+!MESSAGE Phone home failed due to the following issue: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+
+!ENTRY com.codetogether.hq.eclipse 1 0 2026-12-01 12:33:16.522
+!MESSAGE Phone home failed due to the following issue: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
