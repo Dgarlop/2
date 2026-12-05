@@ -12,13 +12,13 @@ public class GestionaGasolinera {
 		 listaSurtidores.add("Surtidor 2");
 		 listaSurtidores.add("Surtidor 3");
 		 
-		 for(int i; i<=8; i++) {
+		 /*for(int i; i<=8; i++) {
 			 for(String c : listaSurtidores) {
-				 String coche = "coche" + i;
+				 String coche2 = "coche" + i.;
 				 Coche coche = new Coche(sema, c);
 			 }
 			
-		 }
+		 }*/
 	}
 
 }
