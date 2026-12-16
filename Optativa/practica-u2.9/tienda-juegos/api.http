@@ -1,0 +1,85 @@
+@url = http://localhost:3000/api/juegos
+
+###############################################
+# EJERCICIO 1 · Lectura con filtros
+###############################################
+
+### 1.1 Todos los juegos (200, 6 juegos, el primero EA Sports FC 26)
+# @name lista
+GET {{url}}
+
+### 1.2 Solo Switch (200: Hollow Knight, Mario Kart 8 Deluxe y Zelda)
+GET {{url}}?plataforma=Switch
+
+### 1.3 Precio menor o igual que 30 (200: Hollow Knight, Minecraft y Stardew Valley)
+GET {{url}}?max=30
+
+### 1.4 Filtros combinados (200: solo Stardew Valley)
+GET {{url}}?plataforma=PC&max=20
+
+### 1.5 max no es un número (400 «max debe ser un número»)
+GET {{url}}?max=abc
+
+### 1.6 Un juego por su id (200). Envía antes la petición 1.1 («lista»): toma el _id del primero
+GET {{url}}/{{lista.response.body.$[0]._id}}
+
+### 1.7 Id con formato correcto que no existe (404 «Juego no encontrado»)
+GET {{url}}/6650a1f2c3b4d5e6f7a8b9ff
+
+### 1.8 Id con formato no válido (400 «Id no válido»)
+GET {{url}}/abc
+
+### 1.9 Pregunta: plataforma sin juegos (200 con [], no 404)
+GET {{url}}?plataforma=Xbox
+
+
+###############################################
+# EJERCICIO 2 · Crear, modificar y borrar
+###############################################
+
+### 2.1 Crear Celeste (201 con el juego y su _id)
+# @name nuevo
+POST {{url}}
+Content-Type: application/json
+
+{ "titulo": "Celeste", "plataforma": "PC", "precio": 19.99 }
+
+### 2.2 Crear Celeste otra vez (400 «Ya existe un juego con ese título»)
+# @name repetido
+POST {{url}}
+Content-Type: application/json
+
+{ "titulo": "Celeste", "plataforma": "PC", "precio": 19.99 }
+
+### 2.3 Crear Tetris con precio negativo (400 «Revisa los datos…»; Tetris no se guarda)
+POST {{url}}
+Content-Type: application/json
+
+{ "titulo": "Tetris", "plataforma": "PC", "precio": -5 }
+
+### 2.4 PUT de Celeste con { "precio": 9.99 } (200 y precio 9.99 en la respuesta)
+PUT {{url}}/{{nuevo.response.body._id}}
+Content-Type: application/json
+
+{ "precio": 9.99 }
+
+### 2.5 PUT de Celeste con { "precio": -1 } (400)
+PUT {{url}}/{{nuevo.response.body._id}}
+Content-Type: application/json
+
+{ "precio": -1 }
+
+### 2.6 PUT de Celeste con { "titulo": "Minecraft" } (400 «Ya existe un juego con ese título»)
+PUT {{url}}/{{nuevo.response.body._id}}
+Content-Type: application/json
+
+{ "titulo": "Minecraft" }
+
+### 2.7 DELETE de Celeste (204, sin cuerpo)
+DELETE {{url}}/{{nuevo.response.body._id}}
+
+### 2.8 DELETE de Celeste otra vez (404 «Juego no encontrado»)
+DELETE {{url}}/{{nuevo.response.body._id}}
+
+### 2.9 Otra vez la lista (200, 6 juegos)
+GET {{url}}

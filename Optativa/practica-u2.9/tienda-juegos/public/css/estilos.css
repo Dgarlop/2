@@ -1,0 +1,20 @@
+body {
+  background: #f1f3f6;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+main h1 {
+  margin-bottom: 1rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding: 1rem 0;
+  text-align: center;
+  color: #6c757d;
+  border-top: 1px solid #dee2e6;
+}
